@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-**Desenvolvedor full stack em formação, com sistema em uso em 5 mercados.**
+**Desenvolvedor full stack. Crio sites e sistemas para pequenos negócios.**
 
-Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e crio sites e sistemas, com IA como apoio no desenvolvimento. O próximo passo é aprender a proteger o que construo.
+Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio no desenvolvimento. O próximo passo é aprender a proteger o que construo.
 
 <p>
   <a href="https://aldemirdev.site"><img src="https://img.shields.io/badge/VER_PORTFÓLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portfólio"></a>
