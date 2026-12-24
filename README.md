@@ -40,7 +40,7 @@ Sou o **Aldemir**, estudante de Análise e Desenvolvimento de Sistemas na UniCes
 </tr>
 </table>
 
-**Outros:** [Kit Financeiro 2027](https://kitfinanceiro2027.site), página de vendas para cliente · [Agro Esporte Clube](https://agroesporteclubelinks.com.br), central de links ([código](https://github.com/0apt/agro-esporte-clube)) · [Todos no portfólio](https://aldemirdev.site)
+**Outros:** [Kit Financeiro 2027](https://kitfinanceiro2027.site), página de vendas para cliente · [Agro Esporte Clube](https://agroesporteclubelinks.com.br), site de links para cliente ([código](https://github.com/0apt/agro-esporte-clube)) · [Todos no portfólio](https://aldemirdev.site)
 
 ## Formação
 
