@@ -1,14 +1,19 @@
-<p align="center">
-  <img src="apresentacao.svg" width="840" alt="Terminal com o comando apt show aldemir-sales. Desenvolvedor web full stack do Rio de Janeiro. Usa React, TypeScript, Node.js e Express, estuda Python e MySQL, tem como próximo passo segurança de aplicações web e está aberto a estágio e projetos.">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="nome-claro.svg">
+    <img src="nome-escuro.svg" width="520" alt="Aldemir Sales">
+  </picture>
 </p>
 
-<p align="center">
+**Desenvolvedor full stack em formação, com sistema em uso em 5 mercados.**
+
+Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e crio sites e sistemas, com IA como apoio no desenvolvimento. O próximo passo é aprender a proteger o que construo.
+
+<p>
   <a href="https://aldemirdev.site"><img src="https://img.shields.io/badge/VER_PORTFÓLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portfólio"></a>
   <a href="https://linkedin.com/in/aldemirsales"><img src="https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:aldemirsalesmoreira@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
-
-Sou o **Aldemir**, estudante de Análise e Desenvolvimento de Sistemas na UniCesumar. Vim da área administrativa e hoje crio aplicações web, com IA como apoio na implementação e na revisão de código. O próximo passo é aprender a proteger o que construo.
 
 ## Stack
 
