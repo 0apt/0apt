@@ -7,7 +7,7 @@
 
 **Desenvolvedor full stack. Crio sites e sistemas sob medida.**
 
-Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio no desenvolvimento. Agora estou aprendendo a fundo o que uso, para depois proteger o que construo.
+Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio no desenvolvimento. Agora estou aprendendo segurança web a fundo, para proteger o que construo.
 
 <p>
   <a href="https://aldemirdev.site"><img src="https://img.shields.io/badge/VER_PORTFÓLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portfólio"></a>
@@ -23,13 +23,13 @@ Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio 
 <b>Front</b>&nbsp; <img alt="HTML" src="https://img.shields.io/badge/HTML-18181B?style=flat-square&logo=html5"> <img alt="CSS" src="https://img.shields.io/badge/CSS-18181B?style=flat-square&logo=css"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript"> <img alt="React" src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript">
 </p>
 <p>
-<b>Back</b>&nbsp; <img alt="Node.js" src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs"> <img alt="APIs" src="https://img.shields.io/badge/APIs-18181B?style=flat-square">
+<b>Back</b>&nbsp; <img alt="Node.js" src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs"> <img alt="Python" src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python"> <img alt="APIs" src="https://img.shields.io/badge/APIs-18181B?style=flat-square">
 </p>
 
 **Aprendendo a fundo**
 
 <p>
-<img alt="Fundamentos de JavaScript" src="https://img.shields.io/badge/Fundamentos_de_JavaScript-18181B?style=flat-square"> <img alt="Segurança web" src="https://img.shields.io/badge/Segurança_web-065F46?style=flat-square">
+<img alt="Segurança web" src="https://img.shields.io/badge/Segurança_web-065F46?style=flat-square">
 </p>
 
 ## Projetos
