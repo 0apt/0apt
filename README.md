@@ -7,7 +7,7 @@
 
 **Desenvolvedor full stack. Crio sites e sistemas sob medida.**
 
-Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio no desenvolvimento. O próximo passo é aprender a proteger o que construo.
+Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio no desenvolvimento. Agora estou aprendendo a fundo o que uso, para depois proteger o que construo.
 
 <p>
   <a href="https://aldemirdev.site"><img src="https://img.shields.io/badge/VER_PORTFÓLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portfólio"></a>
@@ -17,13 +17,20 @@ Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio 
 
 ## Stack
 
-<table>
-<tr><td><b>Front-end</b></td><td><img alt="React" src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5"> <img alt="CSS" src="https://img.shields.io/badge/CSS-18181B?style=flat-square&logo=css"></td></tr>
-<tr><td><b>Back-end</b></td><td><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs"> <img alt="Express" src="https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-18181B?style=flat-square&logo=firebase"> <img alt="APIs REST" src="https://img.shields.io/badge/APIs_REST-18181B?style=flat-square"></td></tr>
-<tr><td><b>APIs de IA</b></td><td><img alt="Google Gemini" src="https://img.shields.io/badge/Google_Gemini-18181B?style=flat-square&logo=googlegemini"> <img alt="Groq" src="https://img.shields.io/badge/Groq-18181B?style=flat-square"></td></tr>
-<tr><td><b>Estudando</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=white"> <img alt="Fundamentos de AWS" src="https://img.shields.io/badge/Fundamentos_de_AWS-18181B?style=flat-square"></td></tr>
-<tr><td><b>A seguir</b></td><td><img alt="Segurança de aplicações web" src="https://img.shields.io/badge/Segurança_de_aplicações_web-065F46?style=flat-square"></td></tr>
-</table>
+**Uso nos projetos, com apoio de IA**
+
+<p>
+<b>Front</b>&nbsp; <img alt="HTML" src="https://img.shields.io/badge/HTML-18181B?style=flat-square&logo=html5"> <img alt="CSS" src="https://img.shields.io/badge/CSS-18181B?style=flat-square&logo=css"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript"> <img alt="React" src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript">
+</p>
+<p>
+<b>Back</b>&nbsp; <img alt="Node.js" src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs"> <img alt="APIs" src="https://img.shields.io/badge/APIs-18181B?style=flat-square">
+</p>
+
+**Aprendendo a fundo**
+
+<p>
+<img alt="Fundamentos de JavaScript" src="https://img.shields.io/badge/Fundamentos_de_JavaScript-18181B?style=flat-square"> <img alt="Segurança web" src="https://img.shields.io/badge/Segurança_web-065F46?style=flat-square">
+</p>
 
 ## Projetos
 
@@ -33,7 +40,7 @@ Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio 
 <a href="https://resumind.site"><img src="resumind.jpg" alt="Página inicial do Resumind"></a>
 <h3>Resumind</h3>
 <p>Analisa o currículo, dá uma nota, mostra o que corrigir e exporta em PDF ou Word. Gratuito.</p>
-<p><sub>React · TypeScript · Node.js · API REST · Gemini e Groq · Firebase</sub></p>
+<p><sub>React · TypeScript · Node.js · APIs de IA</sub></p>
 <p><a href="https://resumind.site"><b>Abrir</b></a> · <a href="https://github.com/0apt/resumind">Código</a></p>
 </td>
 <td width="50%" valign="top">
