@@ -13,13 +13,15 @@ Do Rio de Janeiro, desenvolvendo aplicações web para resolver problemas reais.
 
 **Disponível para projetos e oportunidades em desenvolvimento.**
 
+<a href="https://aldemirdev.site"><img src="projetos.gif" width="760" alt="Demonstração dos projetos Resumind, Kit Financeiro 2027 e Zela"></a>
+
 </div>
 
 ## Sobre mim
 
 Desenvolvo aplicações web com **React, TypeScript e Node.js**, integrando **APIs REST** e utilizando **Inteligência Artificial como apoio à implementação, revisão de código e resolução de problemas**. Estou em transição da área administrativa para tecnologia e busco minha primeira oportunidade profissional em desenvolvimento.
 
-Minha experiência anterior contribui para entender processos, organizar informações e transformar demandas em soluções. Atualmente, aprofundo meus conhecimentos em **Python, MySQL e fundamentos de computação em nuvem**.
+Minha experiência anterior contribui para entender processos, organizar informações e transformar demandas em soluções. Atualmente, aprofundo meus conhecimentos em **Python, MySQL e fundamentos de computação em nuvem**, e meu próximo foco é **segurança de aplicações web**.
 
 ## Projetos em destaque
 
@@ -31,6 +33,20 @@ Aplicação para analisar, editar e exportar currículos, combinando verificaç�
 
 [**Acessar aplicação ↗**](https://resumind.site) · [Ver código](https://github.com/0apt/resumind)
 
+### Frente de caixa, login e painel
+
+Sistema em uso em 5 mercados de bairro. O caixa funciona pelo teclado e recebe em dinheiro, cartão ou PIX. O acesso é separado por tipo de usuário: dono e caixa não veem as mesmas telas.
+
+**Desenvolvido com auxílio do Codex.** O código não é público.
+
+[**Ver telas no portfólio ↗**](https://aldemirdev.site)
+
+### Kit Financeiro 2027 - Página de vendas
+
+Projeto para cliente. A página simula as contas de janeiro e mostra na hora se o mês fecha no azul ou no vermelho.
+
+[**Acessar página ↗**](https://kitfinanceiro2027.site)
+
 ### Agro Esporte Clube - Central de links
 
 Página institucional com identidade visual própria para facilitar o acesso aos canais digitais do clube.
@@ -39,11 +55,19 @@ Página institucional com identidade visual própria para facilitar o acesso aos
 
 [**Acessar central de links ↗**](https://agroesporteclubelinks.com.br) · [Ver código](https://github.com/0apt/agro-esporte-clube)
 
+### Zela - Serviços da prefeitura
+
+Projeto conceito, com uma cidade fictícia. A pessoa toca na rua, direto na maquete, para avisar de um problema e acompanhar o pedido.
+
+**Stack:** HTML, CSS, JavaScript e GSAP.
+
+[**Acessar demonstração ↗**](https://aldemirdev.site/sites/secretaria/index.html) · [Ver código](https://github.com/0apt/aldemir-sales-portfolio/tree/main/site/sites/secretaria)
+
 ### Portfólio pessoal
 
-Apresentação dos meus projetos, trajetória, formação e canais de contato, com navegação por seções e galerias de imagens.
+Apresentação dos meus projetos, trajetória, formação e canais de contato, com vídeos e galerias de imagens.
 
-**Stack:** React, TypeScript, Vite, Tailwind CSS e Motion.
+**Stack:** HTML, CSS e JavaScript, sem framework.
 
 [**Acessar portfólio ↗**](https://aldemirdev.site) · [Ver código](https://github.com/0apt/aldemir-sales-portfolio)
 
