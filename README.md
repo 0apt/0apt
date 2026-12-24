@@ -29,7 +29,7 @@ Aplicação para analisar, editar e exportar currículos, combinando verificaç�
 
 **Stack:** React, TypeScript, Node.js, Express, Tailwind CSS e Firebase.
 
-[**Acessar aplicação ↗**](https://resumind.site) · [Ver código](https://github.com/aldemirsalesdev/resumind)
+[**Acessar aplicação ↗**](https://resumind.site) · [Ver código](https://github.com/0apt/resumind)
 
 ### Agro Esporte Clube - Central de links
 
@@ -37,7 +37,7 @@ Página institucional com identidade visual própria para facilitar o acesso aos
 
 **Stack:** HTML, CSS e JavaScript.
 
-[**Acessar central de links ↗**](https://agroesporteclubelinks.com.br) · [Ver código](https://github.com/aldemirsalesdev/agro-esporte-clube)
+[**Acessar central de links ↗**](https://agroesporteclubelinks.com.br) · [Ver código](https://github.com/0apt/agro-esporte-clube)
 
 ### Portfólio pessoal
 
@@ -45,7 +45,7 @@ Apresentação dos meus projetos, trajetória, formação e canais de contato, c
 
 **Stack:** React, TypeScript, Vite, Tailwind CSS e Motion.
 
-[**Acessar portfólio ↗**](https://aldemirdev.site) · [Ver código](https://github.com/aldemirsalesdev/aldemir-sales-portfolio)
+[**Acessar portfólio ↗**](https://aldemirdev.site) · [Ver código](https://github.com/0apt/aldemir-sales-portfolio)
 
 ## Tecnologias e ferramentas
 
