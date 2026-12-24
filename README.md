@@ -1,106 +1,48 @@
-<div align="center">
+<p align="center">
+  <img src="apresentacao.svg" width="840" alt="Terminal com o comando apt show aldemir-sales. Desenvolvedor web full stack do Rio de Janeiro. Usa React, TypeScript, Node.js e Express, estuda Python e MySQL, tem como próximo passo segurança de aplicações web e está aberto a estágio e projetos.">
+</p>
 
-# Olá, eu sou Aldemir Sales
+<p align="center">
+  <a href="https://aldemirdev.site"><img src="https://img.shields.io/badge/VER_PORTFÓLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portfólio"></a>
+  <a href="https://linkedin.com/in/aldemirsales"><img src="https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:aldemirsalesmoreira@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
-**Desenvolvedor Full Stack em formação**
+Sou o **Aldemir**, estudante de Análise e Desenvolvimento de Sistemas na UniCesumar. Vim da área administrativa e hoje crio aplicações web, com IA como apoio na implementação e na revisão de código. O próximo passo é aprender a proteger o que construo.
 
-Estudante de Análise e Desenvolvimento de Sistemas na UniCesumar.<br>
-Do Rio de Janeiro, desenvolvendo aplicações web para resolver problemas reais.
+## Stack
 
-[![Portfólio](https://img.shields.io/badge/VER_PORTFÓLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aldemirdev.site)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aldemirsales)
-[![E-mail](https://img.shields.io/badge/FALE_COMIGO-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aldemirsalesmoreira@gmail.com)
+<table>
+<tr><td><b>Front-end</b></td><td><img alt="React" src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5"> <img alt="CSS" src="https://img.shields.io/badge/CSS-18181B?style=flat-square&logo=css"></td></tr>
+<tr><td><b>Back-end</b></td><td><img alt="Node.js" src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs"> <img alt="Express" src="https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-18181B?style=flat-square&logo=firebase"></td></tr>
+<tr><td><b>Estudando</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=white"> <img alt="Fundamentos de AWS" src="https://img.shields.io/badge/Fundamentos_de_AWS-18181B?style=flat-square"></td></tr>
+<tr><td><b>A seguir</b></td><td><img alt="Segurança de aplicações web" src="https://img.shields.io/badge/Segurança_de_aplicações_web-065F46?style=flat-square"></td></tr>
+</table>
 
-**Disponível para projetos e oportunidades em desenvolvimento.**
+## Projetos
 
-<a href="https://aldemirdev.site"><img src="projetos.gif" width="760" alt="Demonstração dos projetos Resumind, Kit Financeiro 2027 e Zela"></a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://resumind.site"><img src="resumind.jpg" alt="Página inicial do Resumind"></a>
+<h3>Resumind</h3>
+<p>Analisa o currículo, dá uma nota, mostra o que corrigir e exporta em PDF ou Word. Gratuito.</p>
+<p><sub>React · TypeScript · Node.js · Firebase</sub></p>
+<p><a href="https://resumind.site"><b>Abrir</b></a> · <a href="https://github.com/0apt/resumind">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://aldemirdev.site"><img src="frente-de-caixa.jpg" alt="Tela de venda do sistema de frente de caixa"></a>
+<h3>Frente de caixa</h3>
+<p>Caixa operado pelo teclado, com login e painel separados por tipo de acesso. Em uso em 5 mercados de bairro.</p>
+<p><sub>Com auxílio do Codex · Código não público</sub></p>
+<p><a href="https://aldemirdev.site"><b>Ver telas</b></a></p>
+</td>
+</tr>
+</table>
 
-</div>
+**Outros:** [Kit Financeiro 2027](https://kitfinanceiro2027.site), página de vendas para cliente · [Agro Esporte Clube](https://agroesporteclubelinks.com.br), central de links ([código](https://github.com/0apt/agro-esporte-clube)) · [Todos no portfólio](https://aldemirdev.site)
 
-## Sobre mim
+## Formação
 
-Desenvolvo aplicações web com **React, TypeScript e Node.js**, integrando **APIs REST** e utilizando **Inteligência Artificial como apoio à implementação, revisão de código e resolução de problemas**. Estou em transição da área administrativa para tecnologia e busco minha primeira oportunidade profissional em desenvolvimento.
-
-Minha experiência anterior contribui para entender processos, organizar informações e transformar demandas em soluções. Atualmente, aprofundo meus conhecimentos em **Python, MySQL e fundamentos de computação em nuvem**, e meu próximo foco é **segurança de aplicações web**.
-
-## Projetos em destaque
-
-### Resumind - Análise e edição de currículos
-
-Aplicação para analisar, editar e exportar currículos, combinando verificações de estrutura com recursos de inteligência artificial.
-
-**Stack:** React, TypeScript, Node.js, Express, Tailwind CSS e Firebase.
-
-[**Acessar aplicação ↗**](https://resumind.site) · [Ver código](https://github.com/0apt/resumind)
-
-### Frente de caixa, login e painel
-
-Sistema em uso em 5 mercados de bairro. O caixa funciona pelo teclado e recebe em dinheiro, cartão ou PIX. O acesso é separado por tipo de usuário: dono e caixa não veem as mesmas telas.
-
-**Desenvolvido com auxílio do Codex.** O código não é público.
-
-[**Ver telas no portfólio ↗**](https://aldemirdev.site)
-
-### Kit Financeiro 2027 - Página de vendas
-
-Projeto para cliente. A página simula as contas de janeiro e mostra na hora se o mês fecha no azul ou no vermelho.
-
-[**Acessar página ↗**](https://kitfinanceiro2027.site)
-
-### Agro Esporte Clube - Central de links
-
-Página institucional com identidade visual própria para facilitar o acesso aos canais digitais do clube.
-
-**Stack:** HTML, CSS e JavaScript.
-
-[**Acessar central de links ↗**](https://agroesporteclubelinks.com.br) · [Ver código](https://github.com/0apt/agro-esporte-clube)
-
-### Zela - Serviços da prefeitura
-
-Projeto conceito, com uma cidade fictícia. A pessoa toca na rua, direto na maquete, para avisar de um problema e acompanhar o pedido.
-
-**Stack:** HTML, CSS, JavaScript e GSAP.
-
-[**Acessar demonstração ↗**](https://aldemirdev.site/sites/secretaria/index.html) · [Ver código](https://github.com/0apt/aldemir-sales-portfolio/tree/main/site/sites/secretaria)
-
-### Portfólio pessoal
-
-Apresentação dos meus projetos, trajetória, formação e canais de contato, com vídeos e galerias de imagens.
-
-**Stack:** HTML, CSS e JavaScript, sem framework.
-
-[**Acessar portfólio ↗**](https://aldemirdev.site) · [Ver código](https://github.com/0apt/aldemir-sales-portfolio)
-
-## Tecnologias e ferramentas
-
-**Nos projetos**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript)
-![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express)
-![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-18181B?style=flat-square&logo=css)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss)
-![Firebase](https://img.shields.io/badge/Firebase-18181B?style=flat-square&logo=firebase)
-![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git)
-
-**Estudando atualmente**
-
-Python · MySQL · Fundamentos de AWS
-
-## Formação e desenvolvimento
-
-- **ADS na UniCesumar**, com conclusão prevista para agosto de 2027.
-- Estudos complementares em inteligência artificial, computação em nuvem e suporte de TI.
-- Inglês básico, com foco em leitura técnica.
-
----
-
-<div align="center">
-
-**Tem um projeto ou uma oportunidade? Vamos conversar.**
-
-[Portfólio](https://aldemirdev.site) · [LinkedIn](https://linkedin.com/in/aldemirsales) · [E-mail](mailto:aldemirsalesmoreira@gmail.com)
-
-</div>
+**Análise e Desenvolvimento de Sistemas**, UniCesumar, conclusão prevista para agosto de 2027.<br>
+Cursos: Google IT Support (180 h), Google AI (120 h) e AWS Cloud Practitioner (6 h). Inglês básico, para leitura técnica.
