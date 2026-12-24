@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**Desenvolvedor full stack. Crio sites e sistemas para pequenos negócios.**
+**Desenvolvedor full stack. Crio sites e sistemas sob medida.**
 
 Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio no desenvolvimento. O próximo passo é aprender a proteger o que construo.
 
