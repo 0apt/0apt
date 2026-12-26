@@ -41,7 +41,7 @@ Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio 
 <h3>Resumind</h3>
 <p>Analisa o currículo, dá uma nota, mostra o que corrigir e exporta em PDF ou Word. Gratuito.</p>
 <p><sub>React · TypeScript · Node.js · APIs de IA</sub></p>
-<p><a href="https://resumind.site"><b>Abrir</b></a> · <a href="https://github.com/0apt/resumind">Código</a></p>
+<p><a href="https://resumind.site"><b>Abrir</b></a> · <a href="https://github.com/pwnip/resumind">Código</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://aldemirdev.site"><img src="frente-de-caixa.jpg" alt="Tela de venda do sistema de frente de caixa"></a>
@@ -53,7 +53,7 @@ Estudo Análise e Desenvolvimento de Sistemas na UniCesumar e uso IA como apoio 
 </tr>
 </table>
 
-**Outros:** [Kit Financeiro 2027](https://kitfinanceiro2027.site), página de vendas para cliente · [Agro Esporte Clube](https://agroesporteclubelinks.com.br), site de links para cliente ([código](https://github.com/0apt/agro-esporte-clube)) · [Todos no portfólio](https://aldemirdev.site)
+**Outros:** [Kit Financeiro 2027](https://kitfinanceiro2027.site), página de vendas para cliente · [Agro Esporte Clube](https://agroesporteclubelinks.com.br), site de links para cliente ([código](https://github.com/pwnip/agro-esporte-clube)) · [Todos no portfólio](https://aldemirdev.site)
 
 ## Formação
 
